@@ -15,7 +15,7 @@ The training code uses TensorFlow/Keras and NumPy. Dataset images and trained we
 
 ## Important limitations
 
-This is a historical research prototype, not a production sign-language interpreter. Static-image classification does not cover continuous signing or dynamic signs.
+This is a historical research prototype, not a production sign-language interpreter. These scripts contain Luca’s early baseline; the report describes a later team model and game implementation that are not included in this repository. Static-image classification does not cover continuous signing or dynamic signs.
 
 The original dataset splitter mixes batch-count and example-count units, so `test_split` does not reserve the intended fraction of examples. The code is preserved rather than silently changing the historical experiment. This repository does not claim that a historical accuracy number has been reproduced with a corrected split.
 
